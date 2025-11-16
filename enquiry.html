@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Enquiry | African Monitor</title>
+    <meta name="description" content="Enquire about volunteering, sponsorship or cultural tours with African Monitor." />
+    <link rel="stylesheet" href="home.css">
+<meta name="keywords" content="African Monitor enquiry, Africa NGO enquiry form, SDG services enquiry">
+<link rel="canonical" href="https://st10151780.github.io/WEDE5020-African-Monitor-POE/enquiry.html" />
+<meta name="robots" content="index, follow">
+
+<meta property="og:title" content="African Monitor Enquiry Form">
+<meta property="og:description" content="Enquire about African Monitor’s programmes, volunteering, or development services.">
+<meta property="og:url" content="https://st10151780.github.io/WEDE5020-African-Monitor-POE/enquiry.html">
+<meta property="og:type" content="website">
+
+<meta name="twitter:card" content="summary_large_image">
+
+</head>
+<body>
+    <nav>
+        <div class="logo"><img src="logo.jpg" alt="African Monitor logo"></div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="aboutus.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contactus.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="contact-header">
+        <h1>Make an Enquiry</h1>
+        <p>Select the enquiry type and provide details � we�ll calculate a quick response.</p>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-form">
+            <h2>Enquiry Form</h2>
+            <form id="enquiry-form" novalidate>
+                <div>
+                    <label for="e-name">Full name</label>
+                    <input id="e-name" name="name" type="text" required>
+                </div>
+
+                <div>
+                    <label for="e-email">Email</label>
+                    <input id="e-email" name="email" type="email" required>
+                </div>
+
+                <div>
+                    <label for="e-option">Enquiry Type</label>
+                    <select id="e-option" name="option" required>
+                        <option value="">-- Select --</option>
+                        <option value="volunteer">Volunteer Opportunities</option>
+                        <option value="sponsor">Sponsorship / Partnership</option>
+                        <option value="tour">Cultural Tour</option>
+                    </select>
+                </div>
+
+                <div id="participants-row" style="display:none;">
+                    <label for="e-participants">Participants (for tours)</label>
+                    <input id="e-participants" name="participants" type="number" min="1" value="1">
+                </div>
+
+                <div>
+                    <label for="e-details">Details</label>
+                    <textarea id="e-details" name="details" rows="5" required></textarea>
+                </div>
+
+                <div>
+                    <button type="submit">Get Response</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="contact-info">
+            <h2>Enquiry Result</h2>
+            <div id="enquiry-result" style="min-height:100px;padding:10px;border-radius:8px;background:#fff;"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>@Siphumezo | African Monitor</p>
+    </footer>
+
+    <script>
+    // show/hide participants input
+    const optionSelect = document.getElementById('e-option');
+    optionSelect && optionSelect.addEventListener('change', () => {
+      const row = document.getElementById('participants-row');
+      row.style.display = optionSelect.value === 'tour' ? 'block' : 'none';
+    });
+    </script>
+    <script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://st10151780.github.io/WEDE5020-African-Monitor-POE/sitemap.xml

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact | African Monitor</title>
+    <meta name="description" content="Contact African Monitor — get involved, ask questions, or request information about our programmes and partnerships." />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <link rel="stylesheet" href="home.css">
+<meta name="keywords" content="African Monitor contact, Africa NGO email, development contact form">
+<link rel="canonical" href="https://st10151780.github.io/WEDE5020-African-Monitor-POE/contactus.html" />
+<meta name="robots" content="index, follow">
+
+<meta property="og:title" content="Contact African Monitor">
+<meta property="og:description" content="Get in touch with African Monitor for general enquiries and communication.">
+<meta property="og:url" content="https://st10151780.github.io/WEDE5020-African-Monitor-POE/contactus.html">
+<meta property="og:type" content="website">
+
+<meta name="twitter:card" content="summary_large_image">
+
+</head>
+<body>
+    <nav>
+        <div class="logo"><img src="logo.jpg" alt="African Monitor logo"></div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="aboutus.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contactus.html" aria-current="page">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="contact-header">
+        <h1>Contact Us</h1>
+        <p>We’d love to hear from you. Reach out with any questions or feedback.</p>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-form">
+            <h2>Send Us a Message</h2>
+            <form id="contact-form" novalidate>
+                <div>
+                    <label for="name">Full name</label>
+                    <input id="name" name="name" type="text" placeholder="Your full name" required>
+                </div>
+
+                <div>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="you@example.com" required>
+                </div>
+
+                <div>
+                    <label for="message-type">Message type</label>
+                    <select id="message-type" name="type">
+                        <option value="General">General</option>
+                        <option value="Volunteer">Volunteer</option>
+                        <option value="Partnership">Partnership</option>
+                        <option value="Media">Media/Press</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Type your message here" required></textarea>
+                </div>
+
+                <div>
+                    <button type="submit">Send Message</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="contact-info">
+            <h2>Get in Touch</h2>
+            <p><strong>Address:</strong> 123 Freedom St, Cape Town, South Africa</p>
+            <p><strong>Phone:</strong> +27 123 456 789</p>
+            <p><strong>Email:</strong> info@africanmonitor.org</p>
+
+            <h3>Visit us</h3>
+            <div id="map" class="styled-map"></div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>@Siphumezo | African Monitor</p>
+        <p>Address: 123 Freedom St, Cape Town, South Africa</p>
+        <p>Contact: +27 123 456 789 | info@africanmonitor.org</p>
+    </footer>
+
+    <script src="home.js"></script>
+</body>
+</html>
